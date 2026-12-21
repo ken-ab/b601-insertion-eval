@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 204" width="1080" height="204">
+<title>End-to-end evaluation, 51 valid trials</title>
+<rect width="1080" height="204" rx="12" fill="#101d2b"/>
+<g font-family="Arial,sans-serif" font-size="19" fill="#ecf4fc">
+<text x="28" y="36">FULL TASK    /    42 OF 51 VALID TRIALS</text>
+<circle cx="760" cy="29" r="7" fill="#79e4ce"/>
+<text x="778" y="36">Success</text>
+<path d="M930 21l8 8-8 8-8-8z" fill="#ffb267"/>
+<text x="948" y="36">Failure</text>
+<text x="28" y="88">A    31 / 40</text>
+<circle cx="162" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="184" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="206" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="228" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="250" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="272" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="294" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="316" cy="82" r="7" fill="#79e4ce"/>
+<path d="M338 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="360" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="382" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="404" cy="82" r="7" fill="#79e4ce"/>
+<path d="M426 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="448" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="470" cy="82" r="7" fill="#79e4ce"/>
+<path d="M492 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="514" cy="82" r="7" fill="#79e4ce"/>
+<path d="M536 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="558" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="580" cy="82" r="7" fill="#79e4ce"/>
+<path d="M602 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="624" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="646" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="668" cy="82" r="7" fill="#79e4ce"/>
+<path d="M690 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="712" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="734" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="756" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="778" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="800" cy="82" r="7" fill="#79e4ce"/>
+<path d="M822 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="844" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="866" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="888" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="910" cy="82" r="7" fill="#79e4ce"/>
+<path d="M932 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="954" cy="82" r="7" fill="#79e4ce"/>
+<path d="M976 74l8 8-8 8-8-8z" fill="#ffb267"/>
+<circle cx="998" cy="82" r="7" fill="#79e4ce"/>
+<circle cx="1020" cy="82" r="7" fill="#79e4ce"/>
+<text x="28" y="136">B    11 / 11</text>
+<circle cx="162" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="184" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="206" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="228" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="250" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="272" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="294" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="316" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="338" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="360" cy="130" r="7" fill="#79e4ce"/>
+<circle cx="382" cy="130" r="7" fill="#79e4ce"/>
+<text x="156" y="181">1</text>
+<text x="354" y="181">10</text>
+<text x="574" y="181">20</text>
+<text x="794" y="181">30</text>
+<text x="1014" y="181">40</text>
+<text x="28" y="181">Trial</text>
+</g></svg>
